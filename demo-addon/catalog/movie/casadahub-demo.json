@@ -5,24 +5,24 @@
       "type": "movie",
       "name": "Sintel",
       "releaseInfo": "2010",
-      "poster": "https://images.metahub.space/poster/medium/tt1727587/img",
-      "background": "https://images.metahub.space/background/medium/tt1727587/img"
+      "poster": "https://3lcasanova.github.io/casadahub-site/demo-addon/art/tt1727587-poster.jpg",
+      "background": "https://3lcasanova.github.io/casadahub-site/demo-addon/art/tt1727587-background.jpg"
     },
     {
       "id": "tt2285752",
       "type": "movie",
       "name": "Tears of Steel",
       "releaseInfo": "2012",
-      "poster": "https://images.metahub.space/poster/medium/tt2285752/img",
-      "background": "https://images.metahub.space/background/medium/tt2285752/img"
+      "poster": "https://3lcasanova.github.io/casadahub-site/demo-addon/art/tt2285752-poster.jpg",
+      "background": "https://3lcasanova.github.io/casadahub-site/demo-addon/art/tt2285752-background.jpg"
     },
     {
       "id": "tt0807840",
       "type": "movie",
       "name": "Elephants Dream",
       "releaseInfo": "2006",
-      "poster": "https://images.metahub.space/poster/medium/tt0807840/img",
-      "background": "https://images.metahub.space/background/medium/tt0807840/img"
+      "poster": "https://3lcasanova.github.io/casadahub-site/demo-addon/art/tt0807840-poster.jpg",
+      "background": "https://3lcasanova.github.io/casadahub-site/demo-addon/art/tt0807840-background.jpg"
     }
   ]
 }

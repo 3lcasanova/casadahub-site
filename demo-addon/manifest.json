@@ -1,0 +1,35 @@
+{
+  "id": "com.casanova.casadahub.demo",
+  "version": "1.0.0",
+  "name": "CasaDaHub Demo Films",
+  "description": "Three open-licence short films from the Blender Foundation (Creative Commons), for trying CasaDaHub.",
+  "resources": [
+    "catalog",
+    {
+      "name": "stream",
+      "types": [
+        "movie"
+      ],
+      "idPrefixes": [
+        "tt1727587",
+        "tt2285752",
+        "tt0807840"
+      ]
+    }
+  ],
+  "types": [
+    "movie"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "casadahub-demo",
+      "name": "Demo Films"
+    }
+  ],
+  "idPrefixes": [
+    "tt1727587",
+    "tt2285752",
+    "tt0807840"
+  ]
+}
